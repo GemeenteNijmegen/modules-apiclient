@@ -42,14 +42,14 @@
     "jest": "^30",
     "jest-aws-client-mock": "^0.0.26",
     "jest-junit": "^17",
-    "projen": "^0.105.35",
+    "projen": "^0.105.43",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.0"
   },
   "dependencies": {
-    "@aws-sdk/client-secrets-manager": "^3.1190.0",
-    "@aws-sdk/client-ssm": "^3.1190.0",
+    "@aws-sdk/client-secrets-manager": "^3.1195.0",
+    "@aws-sdk/client-ssm": "^3.1195.0",
     "@gemeentenijmegen/utils": "^0.0.38",
     "axios": "1.18.1"
   },
